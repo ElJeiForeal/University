@@ -79,6 +79,10 @@ Independently developed four mathematical formulas related to prime numbers:
 
 Exploring mathematical properties of prime numbers, divisibility, and prime-counting methods through independent research.
 
+Three of these formulae has been fully proven. I've only written 2 out of the proven 3.
+[Prime number division weights](Documents/Maths/Prime_number_division_weights.pdf)
+[Prime number sieving](Documents/Maths/Prime_number_sieving.pdf)
+
 <a id="en-selected-projects"></a>
 ### Selected Projects
 
@@ -256,6 +260,10 @@ Exploring mathematical properties of prime numbers, divisibility, and prime-coun
 - **მარტივი რიცხვების მთვლელი ფუნქცია:** ჩართვა-გამორიცხვის პრინციპზე დაფუძნებული მეთოდი π(x)-ის გამოსათვლელად, რომელიც x-ზე ნაკლები ან მისი ტოლი მარტივი რიცხვების რაოდენობას აღნიშნავს.
 
 დამოუკიდებლად ვიკვლევ მარტივი რიცხვების თვისებებს, გაყოფადობასა და მარტივი რიცხვების მთვლელ მეთოდებს.
+
+ამ ფორმულებიდან 3 დავამტკიცე. 3 დამტკიცებული ფორმულიდან მარტო 2 მაქვს დაწერილი.
+[Prime number division weights](Documents/Maths/Prime_number_division_weights.pdf)
+[Prime number sieving](Documents/Maths/Prime_number_sieving.pdf)
 
 <a id="ka-selected-projects"></a>
 ### შერჩეული პროექტები
