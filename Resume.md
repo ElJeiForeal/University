@@ -25,6 +25,13 @@ Grade 12 · Expected Graduation: 2027
 ### Academic Performance
 
 - **SAT:** 1410/1600
+  - Math: 790
+  - Evidence-Based Reading and Writing: 620
+- **IELTS Academic:** 7.5 overall
+  - Listening: 8.5
+  - Reading: 7.5
+  - Writing: 6.5
+  - Speaking: 7.0
 - **GPA:** 3.0/4.0
 
 ### Technical Skills
@@ -130,6 +137,13 @@ Exploring mathematical properties of prime numbers, divisibility, and prime-coun
 ### აკადემიური მოსწრება
 
 - **SAT:** 1410/1600
+  - მათემატიკა: 790
+  - კითხვა და წერა (Evidence-Based Reading and Writing): 620
+- **IELTS Academic:** საერთო ქულა — 7.5
+  - Listening: 8.5
+  - Reading: 7.5
+  - Writing: 6.5
+  - Speaking: 7.0
 - **GPA:** 3.0/4.0
 
 ### ტექნიკური უნარები
