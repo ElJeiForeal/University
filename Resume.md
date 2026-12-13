@@ -89,11 +89,6 @@ Exploring mathematical properties of prime numbers, divisibility, and prime-coun
 - Implemented support for multiple keys mapping to the same value.
 - Developed ELJIX, a conversion mechanism that allows otherwise unhashable Python objects to be used in supported dictionary operations.
 - Designed the package to extend the functionality of Python's built-in dictionary.
-
-**ELJIX — Custom Data Structure**
-
-- Independently developed a custom array-like data structure for hashable objects.
-- Focused on designing efficient operations and exploring constant-time operation implementations.
 - Repository: [O-1-Array-ELJIX](https://github.com/ElJeiForeal/O-1-Array-ELJIX)
 
 **JishkOS — Experimental Operating System**
@@ -272,11 +267,6 @@ Exploring mathematical properties of prime numbers, divisibility, and prime-coun
 - განვახორციელე ერთი და იმავე მნიშვნელობისთვის რამდენიმე გასაღების მხარდაჭერა.
 - შევქმენი ELJIX-ის გარდაქმნის მექანიზმი, რომელიც Python-ის ჩვეულებრივად არაჰეშირებად ობიექტებს ლექსიკონის შესაბამის ოპერაციებში გამოყენების საშუალებას აძლევს.
 - მიზნად დავისახე Python-ის ჩაშენებული ლექსიკონის ფუნქციონალის გაფართოება.
-
-**ELJIX — მონაცემთა სტრუქტურა**
-
-- დამოუკიდებლად შევიმუშავე მასივის მსგავსი მონაცემთა სტრუქტურა ჰეშირებადი ობიექტებისთვის.
-- ყურადღება გავამახვილე ოპერაციების ეფექტიანობაზე და მუდმივი დროის სირთულის მქონე იმპლემენტაციების შესწავლაზე.
 - რეპოზიტორია: [O-1-Array-ELJIX](https://github.com/ElJeiForeal/O-1-Array-ELJIX)
 
 **JishkOS — ექსპერიმენტული ოპერაციული სისტემა**
